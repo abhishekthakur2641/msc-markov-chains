@@ -10,5 +10,6 @@ The dissertation follows established results, drawing primarily on J. R. Norris'
 
 ## Materials
 
-- [Final dissertation](thesis.pdf)
-- [Final presentation on continuous-time Markov chains](presentation.pdf)
+- [Semester III presentation: Discrete-time Markov chains](presentation-semester-iii.pdf)
+- [Semester IV presentation: Continuous-time Markov chains](presentation.pdf)
+- [Final dissertation: Discrete- and continuous-time Markov chains](thesis.pdf)
